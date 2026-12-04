@@ -53,8 +53,8 @@ class PredictRequest(BaseModel):
     tenure_months: int = Field(..., ge=0, le=200)
     num_complaints: int = Field(..., ge=0, le=50)
     avg_session_minutes: float = Field(..., ge=0.0, le=500.0)
-    plan_type: str = ""
-    region: str = ""
+    plan_type: str = Field(..., min_length=1)
+    region: str = Field(..., min_length=1)
     request_id: Optional[str] = None
 
 
