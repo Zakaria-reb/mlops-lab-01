@@ -1,1 +1,4 @@
 /candidate.joblib
+
+/churn_model_*.joblib
+/model.joblib
