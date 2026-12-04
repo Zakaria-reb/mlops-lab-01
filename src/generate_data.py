@@ -72,7 +72,7 @@ def generate_churn_dataset(n: int, seed: int = 42) -> pd.DataFrame:
     - plus le nombre de plaintes augmente, plus la probabilité de churn monte ;
     - plus l'ancienneté (tenure) et le temps de session moyen sont élevés,
       plus la probabilité de churn diminue ;
-    - les clients premium ont un churn plus faible que les clients basic ;
+    - les clients prem ium ont un churn plus faible que les clients basic ;
     - l'effet de la région est modélisé comme des ajustements du logit.
 
 
